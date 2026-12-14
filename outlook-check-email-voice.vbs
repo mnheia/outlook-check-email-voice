@@ -3,7 +3,7 @@
 ' Repository: https://github.com/mnheia/outlook-check-email-voice
 ' License: GPL-3.0 (see LICENSE)
 '
-' Copyright (c) 2018 mnheia
+' Copyright (c) 2018 Mnheia
 '
 ' This module is free software; you can redistribute it and/or modify it
 ' under the terms of GNU general public license (gpl) version 3.

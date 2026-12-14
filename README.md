@@ -1,4 +1,4 @@
-Copyright (c) 2018, Mnheia <mnheia@gmail.com>
+Copyright (c) 2018 Mnheia
 
 # outlook-check-email-voice
 A VBS script that checks the number of unread messages in the Outlook inbox and reads the result aloud.
